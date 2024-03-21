@@ -1,1 +1,1 @@
-© pixelegend4 2024
+Copyright © 2023-2024 pixelegend4 - All Rights Reserved
